@@ -165,7 +165,7 @@ datablock AnimalData(MoleData : DefaultPlayerData)
     footprintTrackWidth = 0.4;
     shapeFile = "yolauncher/modpack/mods/LiFx/KnoolMod-Pack/art/Models/3D/Mobiles/WildAnimals/tribe_mole.dts";
     soundFilesPrefix = "wolf";
-    behavior = "yolauncher/modpack/data/ai/tribe_mole.xml";
+    behavior = "yolauncher/modpack/data/ai/Tribe_Mole.xml";
     boundingBox = "1 2.4 1.8";
     runSurfaceAngle = 75;
     maxHP = 650;
