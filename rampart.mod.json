@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "Knool-Pack",
   "name": "Knool Pack",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Adds Knools and Knool weapons (LiF:MMO content for LiF:YO).",
   "authors": [
     "lif-x community"
@@ -55,6 +55,10 @@
       {
         "src": "data/ai/",
         "dest": "data/ai/"
+      },
+      {
+        "src": "yolauncher/modpack/data/ai/",
+        "dest": "yolauncher/modpack/data/ai/"
       },
       {
         "src": "yolauncher/modpack/mods/LiFx/KnoolMod-Pack/",
