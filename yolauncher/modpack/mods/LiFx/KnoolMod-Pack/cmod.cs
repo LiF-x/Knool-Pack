@@ -16,9 +16,16 @@ if (!isObject(LiFxKnoolPack))
 package LiFxKnoolPack
 {
   function LiFxKnoolPack::setup() {
+    LiFx::registerCallback($LiFx::hooks::onDatablockLoad, RegisterCarryImages, LiFxKnoolPack);
     LiFx::registerCallback($LiFx::hooks::onDatablockLoad, RegisterWeaponDatablock, LiFxKnoolPack);
     LiFx::registerCallback($LiFx::hooks::onDatablockLoad, RegisterKnoolDatablock, LiFxKnoolPack);
     LiFx::registerCallback($LiFx::hooks::onMaterialsLoad, RegisterMaterials, LiFxKnoolPack);
+  }
+  // Movable object types' carried-object images, declared without ids so they stay out of
+  // the client's shared 40-id range (976-1015). Generated: see carryImages.cs.
+  function LiFxKnoolPack::RegisterCarryImages()
+  {
+    LiFx::loadRecursivelyInFolder("yolauncher/modpack/mods/LiFx/KnoolMod-Pack", "carryImages.cs");
   }
 
   function LiFxKnoolPack::RegisterWeaponDatablock() {
